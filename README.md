@@ -29,19 +29,12 @@ Profissional dedicado e proativo, com interesse constante em aprender e se desen
 - Programação: Java (lógica e orientação a objetos)
 - Front-end: Angular (básico)
 - Versionamento: Git e GitHub
-- Hardware: montagem e manutenção de computadores
-- Low-code/No-code: FlutterFlow (básico)
 - Redes de computadores: conceitos básicos
-- Organização, trabalho em equipe e foco em resultados
 
 ## 🚀 Projetos públicos no GitHub
 - [product_management](https://github.com/jheffersonjm/product_management) — Cadastro e gerenciamento de produtos com CRUD, login simples com dados mockados e organização por classes.
 - [jheffersonjm](https://github.com/jheffersonjm/jheffersonjm) — Repositório do perfil com o currículo e a página de apresentação usados como portfólio público.
 
-
-### 🎓 Formação acadêmica
-Tecnólogo em Análise e Desenvolvimento de Sistemas — Senac-PR  
-2024 – 2025 (cursando)
 
 
 ### Linguagens conhecidas (estimativas)
